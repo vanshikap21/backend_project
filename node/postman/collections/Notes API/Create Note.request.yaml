@@ -1,0 +1,14 @@
+$kind: http-request
+name: Create Note
+method: POST
+url: '{{base_url}}/notes'
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "title": "Sample note",
+      "content": "This is a sample note"
+    }
+order: 1000
